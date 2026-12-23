@@ -8,3 +8,6 @@ It works with following databases:
 * IBM DB2 (https://www.ibm.com/docs/de/db2/11.1?topic=statements-merge)
 * MS SQL Server (https://learn.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql?view=sql-server-ver16)
 * Teradata (https://docs.teradata.com/r/Teradata-VantageTM-SQL-Data-Manipulation-Language/March-2019/Statement-Syntax/MERGE/Usage-Notes/About-the-MERGE-Statement)
+
+## Compatibility
+The component works with Talend Studio and with [Talaxie](https://talaxie.github.io/) ([talaxie.deilink.fr](https://talaxie.deilink.fr)), the open source alternative to Talend Studio.

@@ -91,7 +91,9 @@ public final class SQLField extends SQLObject implements Comparable<SQLField>, F
 	}
 	
 	public boolean isNullValueAllowed() {
-		return nullEnabled && isPrimaryKey == false;
+		// key columns of a unique index can be nullable: the merge compares them null safe
+		// (a real primary key column is never nullable)
+		return nullEnabled;
 	}
 
 	public static void addCustomTypeBasictypePair(int sqlType, int basicType) {

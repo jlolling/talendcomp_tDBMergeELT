@@ -20,7 +20,7 @@ import de.jlo.talendcomp.dbmerge.DBMerge;
 public class TestDBMerge {
 	
 	private Connection connection = null;
-	private static final String configFile = "/var/testdata/oracle_test_db.properties";
+	private static final String configFile = "/Users/jlolling/development/testdata/oracle_test_db.properties";
 	
 	@Before
 	public void connect() throws Exception {
